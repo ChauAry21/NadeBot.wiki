@@ -17,4 +17,4 @@ Music commands
 * stop
 
 Other Commands
--rants
+* rants
