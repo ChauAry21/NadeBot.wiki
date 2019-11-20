@@ -5,16 +5,16 @@ Here, you will find a guide on how to use each command of the bot a list of comm
 PREFIX: n!
 
 Basic Moderation
--Purge
--Mute
+* Purge
+* Mute
 
 Music commands
--join
--leave
--play
--queue
--skip
--stop
+* join
+* leave
+* play
+* queue
+* skip
+* stop
 
 Other Commands
 -rants
