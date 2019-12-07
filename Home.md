@@ -13,8 +13,9 @@ Music commands
 * leave
 * play
 * queue
+* pause
 * skip
 * stop
 
 Other Commands
-* rants
+* roast
